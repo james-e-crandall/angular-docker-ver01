@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/Azure/azure-dev/main/schemas/v1.0/azure.yaml.json
+
+name: angular-docker-ver01
+services:  
+  app:
+    language: dotnet
+    project: ./angular-docker.AppHost/angular-docker.AppHost.csproj
+    host: containerapp

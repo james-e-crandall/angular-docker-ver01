@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="angular-docker.AppHost/angular-docker.AppHost.csproj" />
+  <Project Path="angular-docker.ServiceDefaults/angular-docker.ServiceDefaults.csproj" />
+</Solution>
